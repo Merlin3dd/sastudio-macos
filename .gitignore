@@ -1,0 +1,17 @@
+# Device-specific calibration, identifiers, and measurement data
+**/CalFile/
+**/*_rfacal.txt
+**/*_ifacal.txt
+**/*_config.txt
+**/*.lic
+*.csv
+*.log
+# Local runtimes, downloaded software and Python cache
+rootfs/
+stage/
+SAStudio-Mac/
+*.tar.gz
+*.deb
+__pycache__/
+*.pyc
+.DS_Store
