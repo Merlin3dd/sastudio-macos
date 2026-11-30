@@ -152,14 +152,6 @@ bash scripts/setup.sh
 
 安装脚本已在原 Mac 完成依赖准备，但尚未在其他 Mac 或新安装环境中完整验证仪器。请勿在该环境中更新固件：更新程序曾无法发现设备。固件更新请使用厂商支持的 Windows 或 Linux 环境。
 
-## Before publishing / Перед публикацией / 发布前检查
-
-Run `python3 scripts/check-publication.py` from this directory. It accepts only the guide and its scripts and blocks files outside the allowlist, likely device-specific calibration identifiers and private keys. If the calibration flash drive is connected, it also checks for its bare device identifier without printing it. **This is not a complete secret scanner:** review every file and do not publish the installation directory, calibration files, logs or device identifiers.
-
-Перед публикацией выполните `python3 scripts/check-publication.py` из папки руководства. Проверка разрешает только перечисленные файлы и блокирует посторонние файлы, возможные идентификаторы калибровки и приватные ключи. Если флешка с калибровкой подключена, проверка также ищет её идентификатор без вывода самого номера. Она не находит все личные данные: дополнительно проверьте содержимое вручную и не публикуйте папку установки, калибровку, журналы или идентификаторы прибора.
-
-发布前，在本目录运行 `python3 scripts/check-publication.py`。它只允许列出的文件，并检查可能的校准标识和私钥。如果校准 U 盘已连接，还会检查其设备标识，但不会输出该标识。此检查不能发现所有敏感信息；仍须人工检查，切勿上传安装目录、校准文件、日志或设备标识。
-
 ## Sources / Источники / 资料
 
 - [HAROGIC SAStudio4 downloads](https://www.harogic.com/harogic-sastudio4/)
